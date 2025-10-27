@@ -1,0 +1,51 @@
+{
+  "name": "sample2",
+  "network": "10.0.0.0/24",
+  "requirements": [
+    50,
+    20,
+    10
+  ],
+  "result": {
+    "allocations": [
+      {
+        "broadcast_address": "10.0.0.63",
+        "hosts_needed": 50,
+        "network_address": "10.0.0.0",
+        "subnet": "10.0.0.0/26",
+        "total_addresses": 64,
+        "usable_addresses": 62
+      },
+      {
+        "broadcast_address": "10.0.0.95",
+        "hosts_needed": 20,
+        "network_address": "10.0.0.64",
+        "subnet": "10.0.0.64/27",
+        "total_addresses": 32,
+        "usable_addresses": 30
+      },
+      {
+        "broadcast_address": "10.0.0.111",
+        "hosts_needed": 10,
+        "network_address": "10.0.0.96",
+        "subnet": "10.0.0.96/28",
+        "total_addresses": 16,
+        "usable_addresses": 14
+      }
+    ],
+    "success": true,
+    "summary": [
+      "10.0.0.0/26",
+      "10.0.0.64/27",
+      "10.0.0.96/28"
+    ],
+    "utilization": {
+      "base_network": "10.0.0.0/24",
+      "free_addresses": 144,
+      "hosts_requested": 80,
+      "total_addresses": 256,
+      "used_addresses": 112,
+      "utilization_percent": 43.75
+    }
+  }
+}
